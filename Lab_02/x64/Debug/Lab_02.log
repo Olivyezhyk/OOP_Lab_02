@@ -1,0 +1,6 @@
+﻿  Money.cpp
+C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №2\Lab_02\Lab_02\Money.cpp(94,18): warning C4244: 'argument': conversion from 'long' to 'unsigned char', possible loss of data
+C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №2\Lab_02\Lab_02\Money.cpp(107,18): warning C4244: 'argument': conversion from 'long' to 'unsigned char', possible loss of data
+  Source.cpp
+  Generating Code...
+  Lab_02.vcxproj -> C:\Users\olegs\Desktop\Проекти\Об'єктно-орієнтоване програмування\Лабораторна робота №2\Lab_02\x64\Debug\Lab_02.exe
